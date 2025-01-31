@@ -1,4 +1,11 @@
 Lillian Griffiths tech journal for NET-150
 
 [[Lab 1‐1 ‐ Network Connectivity testing]]
-[[ Lab 1-1]]
+
+[[Lab 2‐1: Intro to packet tracer]]
+
+[[Lab 2‐2: Observing LAN activity]]
+
+[[Lab 3‐1: ARP observation]]
+
+[[Lab 3‐2: Exploring Broadcast Domains]]
