@@ -9,3 +9,5 @@ Lillian Griffiths tech journal for NET-150
 [[Lab 3‐1: ARP observation]]
 
 [[Lab 3‐2: Exploring Broadcast Domains]]
+
+[[Lab 4‐1: Observing ARP in Packet Tracer]]
