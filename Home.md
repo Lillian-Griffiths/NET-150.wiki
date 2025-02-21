@@ -18,4 +18,4 @@ Lillian Griffiths tech journal for NET-150
 
 [[Lab 5‐1: Routing Class Lab]]
 
-[[Lab 6‐3 ‐ Classful Subnetting]]
+[[Lab 6‐3: Classful Subnetting]]
