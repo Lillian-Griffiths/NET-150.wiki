@@ -22,3 +22,5 @@ Lillian Griffiths tech journal for NET-150
 [[Lab 6‐3: Classful Subnetting]]
 
 [[Lab 7‐1: VLSM]]
+
+[[Lab 9‐1 and 2: Static routes]]
