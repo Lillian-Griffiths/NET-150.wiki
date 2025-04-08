@@ -29,3 +29,5 @@ Lillian Griffiths tech journal for NET-150
 [[Lab 10‐1 and 10‐2: RIP routing]]
 
 [[Lab 11‐1: VLANS]]
+
+[[Lab 12‐1: WLAN]]
