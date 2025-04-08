@@ -27,3 +27,5 @@ Lillian Griffiths tech journal for NET-150
 [[Lab 9‐1 and 2: Static routes]]
 
 [[Lab 10‐1 and 10‐2: RIP routing]]
+
+[[Lab 11‐1: VLANS]]
