@@ -23,7 +23,7 @@ Next, the interfaces must be assigned IP addresses. Select option 2, and complet
 * _When asked about HTTP for the GUI, respond no_
 * _Do the same for the other interface, but use the LAN IP address of 10.0.5.2 instead, with no upstream LAN gateway._
 
-After these steps, add wks01 to your LAN segment.
+After these steps, add wks01 to your LAN segment by adjusting the bridge in Proxmox.
 
 
 [Lab 01 deliverables](https://docs.google.com/document/d/1nBXcuKqRCr2JgrDviUSaZYOrmZX-tIgDm5g83JDHs-Y/edit?usp=sharing)
