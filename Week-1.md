@@ -26,8 +26,4 @@ Next, the interfaces must be assigned IP addresses. Select option 2, and complet
 After these steps, add wks01 to your LAN segment.
 
 
-
-
-I've never used Proxmox before, so there's a learning curve there, but it seems much more intuitive than vmware.
-
 [Lab 01 deliverables](https://docs.google.com/document/d/1nBXcuKqRCr2JgrDviUSaZYOrmZX-tIgDm5g83JDHs-Y/edit?usp=sharing)
