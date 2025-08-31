@@ -1,1 +1,1 @@
-[[NET-150 Tech Journal]]
+[[NET-150-Tech-Journal]]
