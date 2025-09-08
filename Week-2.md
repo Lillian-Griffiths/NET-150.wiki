@@ -11,8 +11,3 @@ Some common DNS record types are:
 For the lab this week, I created a domain controller/DNS server, added computers to the domain, and configured new domain user accounts. There are now two administrator accounts: One local account, and one domain account. There is also a power user domain account, which should be the one used for domain admin tasks.
 
 When adding new computers to the network, it is essential to assign them the DNS server of 10.0.5.5, the DNS server for the domain.
-
-The deliverables for this week's lab and DNS assignment are below.
-
-[SYS-255 Lab 02.docx](https://github.com/user-attachments/files/22199160/SYS-255.Lab.02.docx)
-[Deliverables.docx](https://github.com/user-attachments/files/22199161/Deliverables.docx)
