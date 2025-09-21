@@ -5,3 +5,5 @@ This is the Fall 2025 tech journal for SYS-255, taught by Joe Eastman. Each entr
 [[Week 2]]
 
 [[Week 3]]
+
+[[Week 4]]
