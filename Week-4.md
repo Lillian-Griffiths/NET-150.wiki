@@ -1,0 +1,1 @@
+This week, we focused on DHCP.
