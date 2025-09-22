@@ -1,1 +1,1 @@
-This week, we focused on DHCP.
+This week, we focused on DHCP and Linux.
